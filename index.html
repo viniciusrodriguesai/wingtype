@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070f1c" />
+    <meta
+      name="description"
+      content="One flock. Two words. Turn a sculpture of folded paper butterflies by Vinicius Rodrigues."
+    />
+    <meta property="og:title" content="Wingtype" />
+    <meta
+      property="og:description"
+      content="Freeze the butterflies and turn the camera. A second word appears. Can you find the ivory butterfly in both?"
+    />
+    <title>Wingtype · One flock. Two words.</title>
+    <link rel="icon" href="/mark.svg" />
+  </head>
+  <body>
+    <wing-type>
+      <canvas id="scene" aria-label="Paper butterflies. Drag to rotate or use the turn button."></canvas>
+      <header>
+        <div class="brand">
+          <img src="/mark.svg" width="38" height="34" alt="" />
+          <h1>Wingtype</h1>
+          <span>One flock. Two words.</span>
+        </div>
+        <button id="menu" aria-haspopup="dialog">
+          Menu <svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" /></svg>
+        </button>
+      </header>
+      <main hidden>
+        <div id="track">
+          <span>0°</span
+          ><input
+            id="angle"
+            type="range"
+            min="0"
+            max="90"
+            step="1"
+            value="0"
+            aria-label="Camera angle"
+          /><span>90°</span>
+        </div>
+        <div class="actions">
+          <button id="turn" class="primary">
+            <svg viewBox="0 0 24 24"><path d="M7 6C-1 8-1 16 11 16S26 8 17 6M8 12l4 4-4 4" /></svg>Turn
+            the flock <small>90°</small>
+          </button>
+          <button id="freeze" aria-pressed="false"></button>
+        </div>
+        <button id="follow" hidden><img src="/mark.svg" width="20" alt="" />Follow one</button>
+        <button id="restore" hidden>Return to formation</button>
+        <span id="hint">Drag to rotate</span>
+      </main>
+      <div id="notice" role="status"></div>
+      <div id="announce" class="sr" aria-live="polite"></div>
+      <dialog aria-labelledby="heading"></dialog>
+      <noscript>Enable JavaScript to view Wingtype.</noscript>
+    </wing-type>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

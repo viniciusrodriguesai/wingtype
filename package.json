@@ -1,0 +1,31 @@
+{
+  "name": "wingtype",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node tests/geometry.mjs",
+    "test:player": "node tests/player.mjs",
+    "test:freeze": "node tests/freeze.mjs",
+    "test:visual": "node tests/silhouette.mjs",
+    "test:video": "node tests/video.mjs",
+    "benchmark": "node tests/benchmark.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "6.0.2",
+    "@fontsource/space-grotesk": "6.0.2",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
