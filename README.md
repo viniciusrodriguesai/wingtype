@@ -2,6 +2,8 @@
 
 **One flock. Two words.**
 
+[Open Wingtype](https://viniciusrodriguesai.github.io/wingtype/)
+
 ![The opening view of Wingtype, with folded paper butterflies spelling CODE](docs/wingtype.png)
 
 Freeze the wings and turn the camera a quarter turn. Watch the ivory butterfly on the lower stroke of the E. Where does it land?
@@ -85,5 +87,7 @@ The two PNG glyph atlases in `src/` fix the raster outlines across browsers. The
 Which two words would you choose? [Suggest a pair or a placement algorithm](https://github.com/viniciusrodriguesai/wingtype/issues/new) and tell me what you expect to see halfway through the turn. I’m especially interested in short words paired with long ones and words with accents.
 
 Created by [Vinicius Rodrigues](https://github.com/viniciusrodriguesai). Released under the [MIT License](LICENSE).
+
+I built Wingtype with Codex and Three.js. Two independent Codex reviewers checked the visuals and the implementation, then rechecked the fixes before release.
 
 [Three.js](public/Three-MIT.txt) uses the MIT License. [Space Grotesk](public/Space-Grotesk-OFL.txt) and [DM Sans](public/DM-Sans-OFL.txt) use the SIL Open Font License 1.1.
